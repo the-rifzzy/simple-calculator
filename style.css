@@ -1,0 +1,85 @@
+/* Background Gradient */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(160deg, #000000, #2d2d2d);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Main Calculator Box */
+.calculator {
+  width: 420px;
+  background: #000;
+  padding: 20px;
+  border-radius: 40px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+}
+
+/* Display */
+.display {
+  height: 120px;
+  color: white;
+  font-size: 4rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 10px 20px;
+  overflow: hidden;
+}
+
+/* Buttons Grid */
+.buttons {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Base Button Style */
+.btn {
+  height: 80px;
+  border: none;
+  border-radius: 40px; /* Perfect circle shape like iPhone */
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+/* Colors */
+.dark {
+  background: #333;
+}
+
+.grey {
+  background: #a5a5a5;
+  color: black;
+}
+
+.orange {
+  background: #ff9500;
+}
+
+/* Hover (subtle like iOS) */
+.btn:active {
+  transform: scale(0.96);
+  filter: brightness(1.15);
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 30px;
+}
+
+#history {
+  font-size: 1.2rem;
+  color: #888;
+  height: 30px;
+  text-align: right;
+  padding-right: 10px;
+}
+
